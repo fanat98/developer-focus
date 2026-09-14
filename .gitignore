@@ -1,0 +1,14 @@
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local/editor files
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
