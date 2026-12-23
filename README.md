@@ -76,6 +76,7 @@ The installer creates symlinks:
 
 - `~/.kiro/skills/developer-focus` -> `skill/`
 - `~/.kiro/steering/developer-focus.md` -> `kiro/steering/developer-focus.md`
+- `~/.agents/skills/developer-focus` -> `skill/` (GitHub Copilot, user-level skill)
 
 Existing files are not silently overwritten. If a target already exists and is not the expected symlink, the installer moves it to a timestamped backup first.
 

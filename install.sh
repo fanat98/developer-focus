@@ -8,9 +8,11 @@ STEERING_SOURCE="$SCRIPT_DIR/kiro/steering/developer-focus.md"
 
 KIRO_SKILLS_DIR="$HOME/.kiro/skills"
 KIRO_STEERING_DIR="$HOME/.kiro/steering"
+AGENTS_SKILLS_DIR="$HOME/.agents/skills"
 
 SKILL_TARGET="$KIRO_SKILLS_DIR/developer-focus"
 STEERING_TARGET="$KIRO_STEERING_DIR/developer-focus.md"
+AGENTS_SKILL_TARGET="$AGENTS_SKILLS_DIR/developer-focus"
 
 timestamp() {
   date +"%Y%m%d-%H%M%S"
@@ -51,12 +53,14 @@ install_symlink() {
   echo "$label installed: $target -> $source"
 }
 
-mkdir -p "$KIRO_SKILLS_DIR" "$KIRO_STEERING_DIR"
+mkdir -p "$KIRO_SKILLS_DIR" "$KIRO_STEERING_DIR" "$AGENTS_SKILLS_DIR"
 
 install_symlink "$SKILL_SOURCE" "$SKILL_TARGET" "Kiro skill"
 install_symlink "$STEERING_SOURCE" "$STEERING_TARGET" "Kiro steering"
+install_symlink "$SKILL_SOURCE" "$AGENTS_SKILL_TARGET" "Copilot skill"
 
 echo
 echo "Installed Developer Focus:"
 echo "- Kiro skill: $SKILL_TARGET"
 echo "- Kiro steering: $STEERING_TARGET"
+echo "- Copilot skill: $AGENTS_SKILL_TARGET"
